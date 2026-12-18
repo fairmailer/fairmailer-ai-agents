@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fairmailer",
+  "version": "0.1.0",
+  "description": "Send transactional email, manage hosted templates, debug delivery and check DNS with FairMailer.",
+  "author": {
+    "name": "FairMailer",
+    "email": "contact@fairmailer.com",
+    "url": "https://fairmailer.com"
+  },
+  "homepage": "https://fairmailer.com/integrations/codex",
+  "repository": "https://github.com/fairmailer/fairmailer",
+  "license": "MIT",
+  "keywords": ["email", "fairmailer", "transactional-email", "smtp", "deliverability", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/fairmailer-setup/SKILL.md",
+      "interface": {
+        "displayName": "FairMailer",
+        "shortDescription": "Send and debug transactional email",
+        "longDescription": "Send transactional email from your own verified domain, manage hosted {{variable}} templates, read delivery and bounce timelines, check SPF, DKIM and DMARC, and follow FairMailer best practices. Bundles the FairMailer MCP server and its skills.",
+        "developerName": "FairMailer",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://fairmailer.com/integrations/codex",
+        "privacyPolicyURL": "https://fairmailer.com/privacy",
+        "termsOfServiceURL": "https://fairmailer.com/terms",
+        "defaultPrompt": [
+          "Use FairMailer to check the DNS and deliverability grade of my domain.",
+          "Use FairMailer to send a test email from my app and show its delivery timeline.",
+          "Use FairMailer to create a welcome email template with name and app_name variables."
+        ],
+        "brandColor": "#874FFF",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

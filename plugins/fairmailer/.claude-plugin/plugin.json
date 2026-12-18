@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "fairmailer",
+  "description": "Send transactional email, manage hosted templates, debug delivery and check DNS with FairMailer.",
+  "version": "0.1.0",
+  "author": {
+    "name": "FairMailer",
+    "email": "contact@fairmailer.com",
+    "url": "https://fairmailer.com"
+  },
+  "homepage": "https://fairmailer.com/integrations/claude-code",
+  "repository": "https://github.com/fairmailer/fairmailer",
+  "license": "MIT",
+  "keywords": ["email", "fairmailer", "transactional-email", "smtp", "deliverability", "mcp"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "FairMailer API key",
+      "description": "A ce_test_... key simulates delivery. A ce_live_... key sends real email. Leave empty to use only the DNS checker.",
+      "sensitive": true
+    }
+  },
+  "mcpServers": {
+    "fairmailer": {
+      "command": "npx",
+      "args": ["-y", "fairmailer-mcp"],
+      "env": {
+        "FAIRMAILER_API_KEY": "${user_config.api_key}"
+      }
+    }
+  }
+}
