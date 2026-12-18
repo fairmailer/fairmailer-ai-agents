@@ -1,0 +1,20 @@
+{
+  "name": "fairmailer",
+  "version": "0.1.0",
+  "description": "Send transactional email, manage hosted templates, debug delivery and check DNS with FairMailer.",
+  "contextFileName": "GEMINI.md",
+  "settings": [
+    {
+      "name": "FairMailer API key",
+      "description": "Create one at https://fairmailer.com/dashboard/keys. A ce_test_... key simulates delivery. A ce_live_... key sends real email.",
+      "envVar": "FAIRMAILER_API_KEY",
+      "sensitive": true
+    }
+  ],
+  "mcpServers": {
+    "fairmailer": {
+      "command": "npx",
+      "args": ["-y", "fairmailer-mcp"]
+    }
+  }
+}

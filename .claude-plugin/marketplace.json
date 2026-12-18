@@ -1,0 +1,20 @@
+{
+  "name": "fairmailer",
+  "metadata": {
+    "description": "FairMailer plugins for Claude Code"
+  },
+  "owner": {
+    "name": "FairMailer",
+    "email": "contact@fairmailer.com"
+  },
+  "plugins": [
+    {
+      "name": "fairmailer",
+      "description": "Send transactional email, manage hosted templates, debug delivery and check DNS with FairMailer.",
+      "source": "./plugins/fairmailer",
+      "category": "developer-tools",
+      "homepage": "https://fairmailer.com/integrations/claude-code",
+      "tags": ["email", "transactional-email", "deliverability", "templates", "webhooks", "mcp"]
+    }
+  ]
+}

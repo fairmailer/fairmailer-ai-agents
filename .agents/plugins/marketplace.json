@@ -1,0 +1,20 @@
+{
+  "name": "fairmailer",
+  "interface": {
+    "displayName": "FairMailer"
+  },
+  "plugins": [
+    {
+      "name": "fairmailer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fairmailer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
